@@ -19,10 +19,10 @@ export default function SecretCodeCard({ onCorrect }) {
 
     const handleSubmit = (e) => {
         e.preventDefault()
-        if (code === '123456') {
+        if (code === '100') {
             onCorrect()
         } else {
-            setError("Oops! That’s not the right code.")
+            setError("That's not how long we've been together...")
             setTimeout(() => setError(''), 4000) // Clear error after 4 seconds
         }
     }
@@ -42,7 +42,7 @@ export default function SecretCodeCard({ onCorrect }) {
                         🔒
                     </motion.div>
                 </div>
-                <h2 className="text-xl font-medium text-gradient mb-4 text-center relative z-10">A little secret between us! Enter the code to unlock more love.</h2>
+                <h2 className="text-xl font-medium text-gradient mb-4 text-center relative z-10">Enter the code to unlock more love. Hint: The code is how many days we've been together!</h2>
                 <form onSubmit={handleSubmit} className="space-y-4">
                     <div className="relative">
                         <input

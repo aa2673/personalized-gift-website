@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react'
 import { motion } from 'framer-motion'
 import { Heart } from 'lucide-react'
+import { Cat } from 'lucide-react'
 
 export default function Loader({ onFinish }) {
     const [progress, setProgress] = useState(0)
@@ -27,10 +28,10 @@ export default function Loader({ onFinish }) {
                 animate={{ scale: [1, 1.2, 1] }}
                 transition={{ repeat: Infinity, duration: 0.8 }}
             >
-                <Heart className="w-20 h-20 text-pink-500" fill="currentColor" />
+                <Cat className="w-20 h-20 text-pink-500" fill="currentColor" />
             </motion.div>
             <p className="mt-4 text-xl font-medium text-center px-4 text-gradient">
-                Take a deep breath, my love. A special surprise awaits you...
+                100 days with my perfect boss cat! 
             </p>
             <div className="w-64 h-2 bg-pink-200 rounded-full mt-4 overflow-hidden">
                 <motion.div

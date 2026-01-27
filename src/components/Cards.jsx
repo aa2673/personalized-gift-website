@@ -46,7 +46,7 @@ export default function Cards({ setMusicPlaying, handleShowMainContent }) {
                     <QuestionCard
                         key="initial-card"
                         emoji="💖"
-                        question="At first, I want to ask you something before we go ahead..."
+                        question="First I have a veryyyyyy important question for you..."
                         showButtons={false}
                         btnText="Click here to know"
                         onAnswer={() => {
@@ -75,7 +75,7 @@ export default function Cards({ setMusicPlaying, handleShowMainContent }) {
                     <QuestionCard
                         key="yes-response"
                         emoji="🩷"
-                        question="Yesss! You always make my heart smile! I’m so lucky to have you in my life."
+                        question="Yayyyyy! I'm the happiest man on the planet! I’m so blessed to have you in my life."
                         showButtons={false}
                         btnText="More love ahead"
                         onAnswer={() => setCardState("secretCode")} // Add a new action here
@@ -100,7 +100,7 @@ export default function Cards({ setMusicPlaying, handleShowMainContent }) {
                     <QuestionCard
                         key="final-no-response"
                         emoji="🥺"
-                        question="Oh no! You can't really say no to this! You're already mine. Go back and make the right choice!"
+                        question="Oh no! You're not allowed to say no! You're already mine mwehehehe. Go back and make the right choice!"
                         showButtons={false}
                         btnText="Go back"
                         onAnswer={goToMainQuestion}

@@ -12,7 +12,7 @@ export default function MainContent() {
     const [currentPage, setCurrentPage] = useState(0)
     const [selectedImage, setSelectedImage] = useState(null)
 
-    const nextPage = () => setCurrentPage((prev) => Math.min(prev + 1, 5))
+    const nextPage = () => setCurrentPage((prev) => Math.min(prev + 1, 6))
     const prevPage = () => setCurrentPage((prev) => Math.max(prev - 1, 0))
 
     const pages = [
@@ -25,7 +25,14 @@ export default function MainContent() {
                     transition={{ duration: 0.5 }}
                     className="w-44 h-44 mb-8 rounded-full overflow-hidden shadow-md"
                 >
-                    <img src="/akiyo.jpg" alt="test" width="200" />
+                    <Image
+                        src="/akiyo.jpg"
+                        alt="Heart icon"
+                        priority={true}
+                        width={176}
+                        height={176}
+                        className="object-cover w-full h-full"
+                    />
                 </motion.div>
                 <h1 className="text-4xl md:text-5xl font-bold text-pink-600 mb-4 relative z-10">
                     Our Special Story
@@ -46,15 +53,15 @@ export default function MainContent() {
 
         // Our Journey Page
         <StoryPage key="journey" backgroundColor="bg-gradient-to-br from-blue-200 to-green-200">
-            <h2 className="text-3xl font-bold text-blue-600 mb-6 relative z-10">Our Journey</h2>
+            <h2 className="text-3xl font-bold text-blue-600 mb-6 relative z-10">Our Story</h2>
             <div className="space-y-4 flex-1 overflow-y-auto overflow-x-hidden rounded-xl custom-scrollbar">
                 {[
-                    { date: '14 February, 2022', event: 'Our Journey Began', emoji: '❤️' },
-                    { date: '1 March, 2022', event: 'First Movie Together', emoji: '🎬' },
-                    { date: '1 March, 2022', event: 'First Hug', emoji: '🤗' },
-                    { date: '5 May, 2022', event: 'First Trip Together', emoji: '✈️' },
-                    { date: '10 August, 2022', event: 'First Fight & Patch-up', emoji: '💬' },
-                    { date: '25 December, 2022', event: 'First Christmas Together', emoji: '🎄' },
+                    { date: '30 september 2025', event: 'We first met', emoji: '👀' },
+                    { date: '14 October 2025', event: 'First movie together alone', emoji: '🐑' },
+                    { date: '23 October 2025', event: 'First Time I told you I loved you', emoji: '😆' },
+                    { date: '24 October 2025', event: 'We started dating', emoji: '❤️' },
+                    { date: '2 December, 2025', event: 'We watched the best movie of 2025 in the cinema', emoji: '🦊🐰' },
+                    { date: '12 December, 2025', event: 'We went on our first date in london', emoji: '❄️' },
                 ]
                     .map((item, index) => (
                         <motion.div
@@ -85,7 +92,7 @@ export default function MainContent() {
                         transition={{ duration: 0.5, delay: 0.2 }}
                     >
                         <TimeCounter
-                            startDate="2019-10-23"
+                            startDate="2025-09-30"
                             label="As Friends"
                         />
                     </motion.div>
@@ -95,7 +102,7 @@ export default function MainContent() {
                         transition={{ duration: 0.5, delay: 0.4 }}
                     >
                         <TimeCounter
-                            startDate="2022-01-14"
+                            startDate="2025-10-24"
                             label="As a Couple"
                         />
                     </motion.div>
@@ -114,14 +121,14 @@ export default function MainContent() {
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ delay: 0.5 }}
                 >
-                    Every moment with you is a treasure!
+                    I treasure every second with you baby!
                 </motion.p>
             </div>
         </StoryPage>,
 
         // Photo Gallery Page
         <StoryPage key="gallery" backgroundColor="bg-gradient-to-br from-blue-50 to-cyan-100">
-            <h2 className="text-3xl font-bold text-indigo-600 mb-6 relative z-10">Memorable Moments</h2>
+            <h2 className="text-3xl font-bold text-indigo-600 mb-6 relative z-10">My princess at her cutest</h2>
             <div className="flex-1 rounded-2xl overflow-y-auto overflow-x-hidden custom-scrollbar">
                 <div className="grid grid-cols-2 md:grid-cols-3 gap-4 rounded-2xl">
                     {[1, 2, 3, 4, 5, 6, 7, 8].map((i) => (
@@ -135,7 +142,7 @@ export default function MainContent() {
                         >
                             {/* If you want to show your pics then you can save your pics in public/images folder like this 1.jpg, 2.jpg, 3.jpg then replace the src to this - /images/${i}.jpg */}
                             <Image
-                                src={`https://images.pexels.com/photos/1759823/pexels-photo-1759823.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1`}
+                                src={`/images/${i}.jpg`}
                                 alt={`Gallery image ${i}`}
                                 width={330}
                                 height={270}
@@ -146,18 +153,72 @@ export default function MainContent() {
                 </div>
             </div>
         </StoryPage>,
+            <StoryPage key="split-memory" backgroundColor="bg-gradient-to-br from-purple-100 to-blue-100">
+    <div className="flex flex-col h-full px-4 py-4 md:py-8">
+        
+        {/* Title at the very top */}
+        <h2 className="text-3xl md:text-5xl font-bold text-purple-600 mb-6 text-center relative z-10 font-serif">
+            ho ho ho it's a shiratori
+        </h2>
+
+        {/* The Split Container */}
+        {/* flex-col for mobile (stacked), md:flex-row for desktop (side-by-side) */}
+        <div className="flex flex-col-reverse md:flex-row items-center justify-center w-full h-full gap-4 md:gap-8 max-w-6xl mx-auto">
+            
+            {/* LEFT SIDE: Text Boxes */}
+            <div className="w-full md:w-1/2 flex flex-col justify-center space-y-4 md:space-y-6">
+                {[
+                    "Doomscroll Champion😎",
+                    "Fat Goose Gym and pokecolo pro😼",
+                    "Cutest money and tasty food eater😋",
+                    "Number 1 Napper💤"
+                ].map((text, index) => (
+                    <motion.div
+                        key={index}
+                        className="bg-white/80 backdrop-blur-sm p-4 md:p-6 rounded-xl shadow-lg border-l-4 border-purple-400"
+                        initial={{ opacity: 0, x: -50 }}
+                        animate={{ opacity: 1, x: 0 }}
+                        transition={{ duration: 0.5, delay: 0.2 + (index * 0.1) }}
+                    >
+                        <p className="text-lg md:text-xl text-purple-900 font-medium">
+                            {text}
+                        </p>
+                    </motion.div>
+                ))}
+            </div>
+
+            {/* RIGHT SIDE: The Big Rectangle Photo */}
+            <motion.div 
+                className="w-full md:w-1/2 h-64 md:h-[500px] relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white"
+                initial={{ opacity: 0, x: 50 }}
+                animate={{ opacity: 1, x: 0 }}
+                transition={{ duration: 0.6 }}
+            >
+                <Image 
+                    src="/images/10.jpg"  /* <--- Don't forget to change this! */
+                    alt="Side by side memory"
+                    fill
+                    className="object-cover"
+                />
+            </motion.div>
+
+        </div>
+    </div>
+</StoryPage>,
+
+
 
         // Letter page
         <StoryPage key="letter" backgroundColor="bg-gradient-to-br from-blue-200 to-gray-200">
-            <h2 className="text-3xl font-bold text-blue-600 mb-6 relative z-10">A Special Message</h2>
+            <h2 className="text-3xl font-bold text-blue-600 mb-6 relative z-10">A Special Message for A Special Girl</h2>
             <div className="bg-white rounded-xl p-6 shadow-md overflow-y-auto flex-1 custom-scrollbar">
                 <div className="relative z-10">
                     <div className="text-gray-700 text-lg leading-relaxed mb-4">
-                        <p>From the very first moment our paths crossed, life has felt more beautiful, more exciting, and more meaningful. Every smile, every conversation, and every memory we've shared has built a story so precious that no words can truly capture it. I feel incredibly grateful to have someone like you by my side, someone who understands me without even saying a word, someone who brings light even on the darkest days. Through ups and downs, laughter and tears, you've been a constant source of strength and happiness. As we continue to write our journey together, I want you to always remember that you are deeply cherished, endlessly appreciated, and truly loved. Here's to the countless memories we've yet to create and the beautiful future that awaits us. You are, and always will be, my favorite part of every day.💖</p>
+                        <p>まずさ、これだけは言わせて… ほんとにほんとにメッチャ愛してる！！！！ もう一緒に100日経ったなんて信じられないね 俺の人生に現れてくれて、愛してくれて本当にありがとう。もし瑶がいなかったら、今みたいな幸せな毎日は絶対に送れてなかったと思う。 出会って恋に落ちたこと、ほんと神様に感謝してるし、二人のことは毎日祈ってるよ。 一緒にいると毎日何度も惚れ直しちゃうし、他の人を好きになるなんて絶対考えられない。 これからの人生を一緒に歩んでいけるのがすごく楽しみ。 ずっと瑶を幸せにするし、一生懸命愛し続けるって誓うよ。これからもずっとよろしくね！白鳥姫ずっと愛してる!</p>
                     </div>
                     <p className="text-right text-rose-600 font-semibold">
                         Forever yours,<br />
-                        Your love❤️
+                        Your knight❤️
                     </p>
                 </div>
             </div>
@@ -248,11 +309,11 @@ export default function MainContent() {
                     >
                         {/* When showing your own pics replace image src with this - /images/${selectedImage}.jpg */}
                         <Image
-                            src={`https://images.pexels.com/photos/1759823/pexels-photo-1759823.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1`}
+                            src={`/images/${selectedImage}.jpg`}
                             alt={`Gallery image ${selectedImage}`}
-                            width={300}
-                            height={250}
-                            className="rounded-2xl w-auto h-auto"
+                            width={800}   // Increased so it looks sharp when big
+                            height={600}  // Increased resolution
+                            className="rounded-2xl max-h-[80vh] max-w-[90vw] w-auto h-auto object-contain"
                         />
                         <p className="mt-4 text-center text-gray-700">Moment {selectedImage}</p>
                     </motion.div>
